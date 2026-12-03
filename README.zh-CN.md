@@ -15,7 +15,20 @@
 
 ## 安装
 
-请使用 Python 3.10 或更高版本，并建议在独立环境中安装：
+需要 Python 3.11 或更高版本。可直接从 PyPI 安装：
+
+```bash
+# 仅运行已编译的变分线路。
+python -m pip install cqlib-vqe
+
+# 进行分子哈密顿量和 UCCSD 预处理。
+python -m pip install "cqlib-vqe[chemistry]"
+
+# 在分子预处理基础上启用天衍执行。
+python -m pip install "cqlib-vqe[chemistry,tianyan]"
+```
+
+或从源码克隆并在独立环境中安装：
 
 ```bash
 git clone https://github.com/cq-lib/cqlib-vqe.git

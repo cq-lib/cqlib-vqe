@@ -26,8 +26,20 @@ The primary public import is `cqlib_vqe`.
 
 ## Installation
 
-Clone the repository and create an isolated Python environment. Python 3.10 or
-newer is required.
+Python 3.11 or newer is required. Install directly from PyPI:
+
+```bash
+# Local VQE from a precompiled ansatz.
+python -m pip install cqlib-vqe
+
+# Molecular Hamiltonian and UCCSD preprocessing.
+python -m pip install "cqlib-vqe[chemistry]"
+
+# Tianyan execution in addition to molecular preprocessing.
+python -m pip install "cqlib-vqe[chemistry,tianyan]"
+```
+
+Or clone the repository and install from source in an isolated environment:
 
 ```bash
 git clone https://github.com/cq-lib/cqlib-vqe.git

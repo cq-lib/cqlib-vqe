@@ -114,13 +114,14 @@ def test_prepare_measures_only_group_support_and_remaps_physical_qubits():
     assert plan.groups[0].measured_logical_qubits == (0,)
     assert plan.groups[0].measured_physical_qubits == (5,)
     script = plan.circuits[0]
-    assert "CZ Q5 Q9" in script
-    assert "CX Q5 Q9" not in script
-    assert "H Q5" not in script
-    assert "RZ Q5 3.141592653589793" in script
-    assert "Y2P Q5" in script
-    assert "M Q5" in script
-    assert "M Q9" not in script
+    lines = script.splitlines()
+    assert "CZ Q5 Q9" in lines
+    assert "CX Q5 Q9" not in lines
+    assert "H Q5" not in lines
+    assert "RZ Q5 3.141592653589793" in lines
+    assert "Y2P Q5" in lines
+    assert "M Q5" in lines
+    assert "M Q9" not in lines
 
 
 def test_strict_ordered_results_compute_energy_from_counts_only():
