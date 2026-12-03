@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cqlib-vqe"
-version = "0.1.0-beta.1"
+version = "0.1.0"
 description = "Adaptive canonical singlet-UCCSD and active-space VQE for cqlib 2.x"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{name = "Cqlib VQE Contributors"}]
@@ -20,11 +20,10 @@ keywords = [
     "cqlib",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 5 - Production/Stable",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -35,7 +34,7 @@ classifiers = [
 dependencies = [
     "numpy>=2.1",
     "scipy>=1.11",
-    "cqlib>=2.0.0b1",
+    "cqlib>=2.0.0",
 ]
 
 [project.optional-dependencies]
@@ -44,14 +43,14 @@ chemistry = [
     "openfermionpyscf>=0.5",
     "pyscf>=2.6",
 ]
-tianyan = ["cqlib-tianyan>=0.1.0b1"]
+tianyan = ["cqlib-tianyan>=0.1.0"]
 test = ["pytest>=8"]
 dev = ["build>=1.2", "pytest>=8", "ruff>=0.6"]
 all = [
     "openfermion>=1.6",
     "openfermionpyscf>=0.5",
     "pyscf>=2.6",
-    "cqlib-tianyan>=0.1.0b1",
+    "cqlib-tianyan>=0.1.0",
 ]
 
 [tool.setuptools.packages.find]
@@ -65,7 +64,7 @@ addopts = "-ra"
 pythonpath = ["."]
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 100
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
